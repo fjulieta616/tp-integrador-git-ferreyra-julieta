@@ -25,5 +25,8 @@ Organizar informacion basica sobre el desarrollo de software y demostrar el uso 
 - git push
 - git pull
 
-## Autora
-Julieta Ferreyra
+## Importancia del control de versiones
+
+El control de versiones permite conservar un historial de los cambios realizados en un proyecto. Gracias a Git podemos recuperar versiones anteriores, trabajar en distintas ramas y organizar mejor el desarrollo.
+
+GitHub complementa estas funciones al permitir compartir proyectos y colaborar con otros desarrolladores.
