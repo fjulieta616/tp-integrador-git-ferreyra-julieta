@@ -1,0 +1,24 @@
+PROYECTO: Guía básica de Git, GitHub y Desarrollo de Software
+
+INTRODUCCIoN
+
+El desarrollo de software consiste en crear programas y aplicaciones para resolver problemas o facilitar tareas.
+
+ETAPAS DEL DESARROLLO
+
+1. Analisis: identificar que problema se necesita resolver.
+2. Planificacion: organizar las tareas y los recursos.
+3. Diseño: definir como funcionara el programa.
+4. Desarrollo: escribir el codigo.
+5. Pruebas: comprobar que el programa funcione correctamente.
+6. Mantenimiento: corregir errores y realizar mejoras.
+
+HERRAMIENTAS
+
+Git: permite controlar las versiones de un proyecto.
+GitHub: permite almacenar repositorios y colaborar con otras personas.
+Visual Studio Code: es un editor de codigo utilizado para desarrollar proyectos.
+
+CONCLUSION
+
+Las herramientas de desarrollo permiten organizar mejor el trabajo, registrar cambios y facilitar la colaboracion entre programadores.

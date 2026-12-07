@@ -1,0 +1,20 @@
+EJEMPLO DE ORGANIZACIoN DE UN PROYECTO
+
+Nombre: Mi primera aplicacion
+
+Objetivo:
+Crear una aplicacion sencilla que permita organizar tareas.
+
+Funciones principales:
+- Agregar tareas.
+- Consultar tareas.
+- Marcar tareas como completadas.
+- Eliminar tareas.
+
+Organizacion:
+- README.md: explica el proyecto.
+- src/: contiene los archivos principales.
+- docs/: contiene la documentacion.
+- recursos/: contiene ejemplos y materiales complementarios.
+
+Este ejemplo permite comprender como organizar los archivos de un proyecto de software.
