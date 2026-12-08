@@ -55,6 +55,8 @@ Se creo un Issue para registrar las tareas de mejora de la documentacion.
 
 Ademas, se conecto el repositorio local con GitHub, se realizaron operaciones de push y pull y se clono el repositorio en otra carpeta de la computadora. Finalmente, se comprobo su estado utilizando `git status`.
 
+La integracion de los cambios se realizo mediante un Pull Request en GitHub. Una vez revisado, se fusiono la rama `mejora-readme` con la rama principal `main`. Esta operacion quedo registrada en el historial mediante un commit de merge. No se ejecuto el comando `git merge` directamente desde la terminal.
+
 ## Uso de git reset, git switch y git checkout
 
 Se utilizo `git reset README.md` para quitar el archivo README.md del area de preparacion, sin eliminar sus modificaciones.
